@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Visitation App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <link rel="icon" type="image/png" href="/visitation.png">
+    
+    <script src="https://apis.google.com/js/api.js"></script>
+
+    <style>
+        /* Forces the HTML and BODY to be 100% of the viewport */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* Prevents double scrollbars */
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #f8f8f8; /* A very light off-white background */
+        }
+
+        /* --- Header Styling (Main Page Header) --- */
+        #app-header {
+            background-color: #1a2c47; /* Dark Blue from fbcclintonla.com (primary) */
+            color: #ffffff; /* White text */
+            padding: 10px 15px;
+            text-align: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            height: 50px; /* Fixed height */
+            box-sizing: border-box; 
+            line-height: 30px; /* Vertically align text */
+        }
+
+        /* --- Iframe Container Styling --- */
+        #iframe-container {
+            /* Calculate remaining height (100% of viewport minus header height 50px) */
+            height: calc(100% - 50px); 
+            width: 100%;
+            position: relative; 
+        }
+
+        /* Forces the iframe to fill the entire container */
+        #gas-iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: none;
+            /* Optional: Add a subtle loading background until the iframe content loads */
+            background-color: #e2e8f0; 
+        }
+    </style>
+</head>
+<body>
+
+    <div id="app-header">
+        First Baptist Church of Clinton, LA
+    </div>
+
+    <div id="iframe-container">
+        <iframe 
+            id="gas-iframe" 
+            src="https://script.google.com/macros/s/AKfycbzcGLlpoXnrHRL0b8NuKiyhfcCmHFwIonzbdNkHXpHfw5mNSw7CGqQxoJ2SOv7NDAw/exec" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    
+    </body>
+</html>
